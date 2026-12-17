@@ -1,0 +1,8 @@
+{
+  "name": "finance-app",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ]
+}

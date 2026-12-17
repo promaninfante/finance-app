@@ -91,3 +91,13 @@ amplify/backend/.temp
 *.tfstate.backup
 .terraform/
 env.json
+
+# ============================================================
+# Capture layer (npm workspaces: packages/*, apps/*)
+# ============================================================
+node_modules/
+apps/mobile/ios/
+apps/mobile/android/
+apps/mobile/.expo/
+# Real notification/statement samples exported from the phone. Never commit.
+corpus/
